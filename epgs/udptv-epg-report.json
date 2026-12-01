@@ -1,11 +1,12 @@
 {
-  "channels_with_epg_count": 245,
+  "channels_with_epg_count": 244,
   "channels_without_epg": [
     "543174",
     "Amazon.US.BBCFood",
     "ANC",
     "anc.click",
     "Animax HD",
+    "Arena.Esport.hr",
     "BBC Lifestyle",
     "beIN Sports 2 HD",
     "beIN Sports 3",
@@ -57,8 +58,8 @@
     "StarHub",
     "ClickTheCity Cinema One"
   ],
-  "generated_at": "2026-11-30T13:11:51.483827+00:00",
-  "programme_count": 24711,
+  "generated_at": "2026-12-01T01:34:13.030256+00:00",
+  "programme_count": 24951,
   "requested_channel_count": 283,
   "selected_source_by_channel": {
     "100.astro": "Astro",
@@ -94,7 +95,6 @@
     "Amazon.US.CBSNewsChicago": "Cignal fallback",
     "Amazon.US.CBSNewsNewYork": "Cignal fallback",
     "Amazon.US.HBOBoxing": "Cignal fallback",
-    "Arena.Esport.hr": "EPGShare Croatia Arena Sports",
     "Arena.Fight.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.1.HD.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.10.HD.hr": "EPGShare Croatia Arena Sports",
