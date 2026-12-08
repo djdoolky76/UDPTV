@@ -57,8 +57,8 @@
     "StarHub",
     "ClickTheCity Cinema One"
   ],
-  "generated_at": "2026-12-07T13:12:50.102265+00:00",
-  "programme_count": 24920,
+  "generated_at": "2026-12-08T01:07:42.204913+00:00",
+  "programme_count": 25134,
   "requested_channel_count": 283,
   "selected_source_by_channel": {
     "100.astro": "Astro",
@@ -135,7 +135,7 @@
     "FX.HD.ca2": "EPGShare Canada",
     "Food.Network.HD.us2": "EPGShare US",
     "Fox.News.Channel.HD.us2": "EPGShare US",
-    "Fox.Sports.4K.us2": "EPGShare US",
+    "Fox.Sports.4K.us2": "Cignal fallback",
     "GMA.Life.TV.us2": "EPGShare US",
     "GMA.News.TV.hk": "epg.pw GMA News TV",
     "GMA.Pinoy.TV.us2": "EPGShare US",
