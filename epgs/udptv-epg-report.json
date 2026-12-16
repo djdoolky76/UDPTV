@@ -1,5 +1,5 @@
 {
-  "channels_with_epg_count": 243,
+  "channels_with_epg_count": 242,
   "channels_without_epg": [
     "543174",
     "Amazon.US.BBCFood",
@@ -40,6 +40,7 @@
     "StarMoviesSelect.in",
     "TAPACTIONFLIX.ph",
     "truefm_tv",
+    "tv5.click",
     "viva-cinema.click"
   ],
   "custom_schedule_sources": {
@@ -59,8 +60,8 @@
     "StarHub",
     "ClickTheCity Cinema One"
   ],
-  "generated_at": "2026-12-16T01:11:38.647984+00:00",
-  "programme_count": 24635,
+  "generated_at": "2026-12-16T12:58:09.298023+00:00",
+  "programme_count": 24418,
   "requested_channel_count": 283,
   "selected_source_by_channel": {
     "100.astro": "Astro",
@@ -303,7 +304,6 @@
     "starmoviesselect.jio": "JioTV selected channels",
     "truTV.HD.us2": "EPGShare US",
     "tv5": "Mediaquest Cignal",
-    "tv5.click": "Cignal fallback",
     "tvmaria_prd": "Mediaquest Cignal",
     "untv.ph": "custom recurring schedule"
   }
