@@ -1,12 +1,12 @@
 {
-  "channels_with_epg_count": 242,
+  "channels_with_epg_count": 243,
   "channels_without_epg": [
     "543174",
     "Amazon.US.BBCFood",
     "ANC",
     "anc.click",
     "Animax HD",
-    "Arena.Esport.hr",
+    "Arena.Sport.8.HD.hr",
     "BBC Lifestyle",
     "beIN Sports 2 HD",
     "beIN Sports 3",
@@ -40,7 +40,6 @@
     "StarMoviesSelect.in",
     "TAPACTIONFLIX.ph",
     "truefm_tv",
-    "tv5.click",
     "viva-cinema.click"
   ],
   "custom_schedule_sources": {
@@ -60,8 +59,8 @@
     "StarHub",
     "ClickTheCity Cinema One"
   ],
-  "generated_at": "2026-12-16T12:58:09.298023+00:00",
-  "programme_count": 24418,
+  "generated_at": "2026-12-17T01:01:44.136440+00:00",
+  "programme_count": 24314,
   "requested_channel_count": 283,
   "selected_source_by_channel": {
     "100.astro": "Astro",
@@ -97,6 +96,7 @@
     "Amazon.US.CBSNewsChicago": "Cignal fallback",
     "Amazon.US.CBSNewsNewYork": "Cignal fallback",
     "Amazon.US.HBOBoxing": "Cignal fallback",
+    "Arena.Esport.hr": "EPGShare Croatia Arena Sports",
     "Arena.Fight.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.1.HD.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.10.HD.hr": "EPGShare Croatia Arena Sports",
@@ -106,7 +106,6 @@
     "Arena.Sport.5.HD.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.6.HD.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.7.HD.hr": "EPGShare Croatia Arena Sports",
-    "Arena.Sport.8.HD.hr": "EPGShare Croatia Arena Sports",
     "Arena.Sport.9.HD.hr": "EPGShare Croatia Arena Sports",
     "Big.Ten.Network.HD.us2": "EPGShare US",
     "CBC.Vancouver.ca2": "EPGShare Canada",
@@ -304,6 +303,7 @@
     "starmoviesselect.jio": "JioTV selected channels",
     "truTV.HD.us2": "EPGShare US",
     "tv5": "Mediaquest Cignal",
+    "tv5.click": "Cignal fallback",
     "tvmaria_prd": "Mediaquest Cignal",
     "untv.ph": "custom recurring schedule"
   }
